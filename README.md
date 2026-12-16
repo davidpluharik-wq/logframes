@@ -1,5 +1,7 @@
 # logframes
 
+[![CI](https://github.com/davidpluharik-wq/logframes/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/davidpluharik-wq/logframes/actions/workflows/ci.yml)
+
 Groups journald JSON, nginx access/error and JSON-line logs into deterministic
 incident frames using fixed-window error counts. It reads files (or stdin),
 writes nothing, makes no network calls and has no runtime dependencies.
