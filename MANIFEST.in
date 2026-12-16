@@ -1,0 +1,12 @@
+include LICENSE
+include README.md
+include CHANGELOG.md
+include logframes/py.typed
+include examples/access.log
+include examples/app.jsonl
+include examples/journal.jsonl
+include examples/clean.jsonl
+include examples/broken.log
+recursive-include tests *.py
+recursive-include scripts *.py
+recursive-include tools *.py

@@ -1,0 +1,12 @@
+{"ts":"2026-01-15T10:00:10Z","level":"info","service":"api","message":"request started id=8821"}
+{"ts":"2026-01-15T10:01:05Z","level":"error","service":"api","message":"database timeout after 3000ms"}
+{"ts":"2026-01-15T10:01:25Z","level":"error","service":"api","message":"database timeout after 3000ms"}
+{"ts":"2026-01-15T10:01:45Z","level":"warning","service":"api","message":"retrying order 1044 attempt 1"}
+{"ts":"2026-01-15T10:02:10Z","level":"error","service":"worker","message":"job 77 failed: database timeout after 3000ms"}
+{"ts":"2026-01-15T10:02:30Z","level":"error","service":"worker","message":"job 78 failed: database timeout after 3000ms"}
+{"ts":"2026-01-15T10:03:20Z","level":"info","service":"api","message":"request completed in 42ms"}
+{"ts":"2026-01-15T10:05:00Z","level":"info","service":"worker","message":"queue drained"}
+{"ts":"2026-01-15T10:12:05Z","level":"info","service":"api","message":"request completed in 42ms"}
+{"ts":"2026-01-15T10:20:08Z","level":"warning","service":"api","message":"retrying order 2051 attempt 1"}
+{"ts":"2026-01-15T10:20:18Z","level":"error","service":"api","message":"upstream connect failed after 250ms"}
+{"ts":"2026-01-15T10:20:40Z","level":"error","service":"api","message":"upstream connect failed after 250ms"}

@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "logframes"
+version = "0.1.0"
+description = "Groups journald, nginx and JSON logs into deterministic incident frames by windowed error counts; offline, no ML."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "David Pluhařík" }]
+keywords = ["logs", "journald", "nginx", "log-analysis", "incident-response", "observability", "cli"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: System Administrators",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: System :: Logging",
+  "Topic :: System :: Systems Administration",
+  "Topic :: Utilities",
+  "Typing :: Typed",
+]
+
+[project.scripts]
+logframes = "logframes.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/davidpluharik-wq/logframes"
+Changelog = "https://github.com/davidpluharik-wq/logframes/blob/main/CHANGELOG.md"
+
+[tool.setuptools]
+packages = ["logframes"]
+
+[tool.setuptools.package-data]
+logframes = ["py.typed"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B"]
+ignore = ["E501"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["logframes"]

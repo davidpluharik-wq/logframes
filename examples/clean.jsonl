@@ -1,0 +1,4 @@
+{"ts":"2026-01-15T10:10:00Z","level":"info","service":"api","message":"server started on port 8080"}
+{"ts":"2026-01-15T10:10:30Z","level":"info","service":"api","message":"request completed in 12ms"}
+{"ts":"2026-01-15T10:11:00Z","level":"info","service":"worker","message":"queue drained"}
+{"ts":"2026-01-15T10:11:30Z","level":"info","service":"api","message":"shutdown requested"}
